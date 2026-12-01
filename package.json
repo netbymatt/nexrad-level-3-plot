@@ -35,7 +35,7 @@
 	},
 	"dependencies": {
 		"canvas": "^3.0.0",
-		"glob": "^13.0.0",
+		"glob": "^15.0.0",
 		"nexrad-level-3-data": "^1.0.1"
 	},
 	"engines": {
